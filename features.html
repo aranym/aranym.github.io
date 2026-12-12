@@ -38,36 +38,36 @@ Features<br />
 
 <div id="Content">
 	<h1>Features</h1>
-	<p>Although ARAnyM is still unfinished, a work-in-progress and the current status is about <em>beta</em> it offers an interesting list of features:
+	<p>ARAnyM offers an interesting list of features:
 	  <ul>
-	    <li>MC68040 compatible CPU (including optional MMU!)</li>
-	    <li>MC68881 compatible FPU</li>
-	    <li>JIT Compiler for CPU and FPU (speeds up CPU+FPU up to 10x!)</li>
+	    <li>MC68040 compatible CPU (including optional full MMU emulation)</li>
+	    <li>MC68881/68882 compatible FPU</li>
+	    <li>JIT compiler for CPU and FPU on x86, x86-64 and ARM hosts (speeds up CPU+FPU up to 10x!)</li>
 	    <li>ST-RAM 14 MB</li>
 	    <li>Fast-RAM configurable 0-3824 MB</li>
-	    <li>Host accelerated fVDI graphics (large highcolor/truecolor resolutions)</li>
-            <li>Access to Host OS filesystems using BetaDOS or MiNT native XFS driver</li>
-            <li>Ethernet networking via host using MiNT-Net XIF driver</li>
+	    <li>Host accelerated fVDI graphics (large highcolor/truecolor resolutions, optionally via OpenGL)</li>
+	    <li>OpenGL for Atari programs (NFOSMesa)</li>
+	    <li>Access to Host OS filesystems using BetaDOS or MiNT native XFS driver</li>
+	    <li>Ethernet networking via host using MiNT-Net XIF driver</li>
 	    <li>TOS 4.x XBIOS and also DMA compatible sound (16-bit 48 kHz stereo sound)</li>
-	    <li>Parallel port (bidirectional)</li>
+	    <li>Clipboard shared with the host</li>
+	    <li>Native CD-ROM access and host SCSI devices</li>
+	    <li>Host joysticks and gamepads as Atari joysticks and Jaguar joypads</li>
+	    <li>MIDI, parallel and serial ports connected to host files, programs or devices</li>
+	    <li>Mouse moving freely in and out of the ARAnyM window</li>
+	    <li>Boots TOS 4.04, EmuTOS, MagiC or Linux-m68k; EmuTOS is downloaded automatically if no operating system is found</li>
 	    <li>MFP, IKBD, ACIA, VIDEL, BLITTER, FDC, IDE, DSP MC56001<br />
 	      <small>Please note that most hardware emulation is there just to make TOS booting possible. It is not our goal to create an emulator of existing Atari machine. Don't expect that ill-designed applications will work as they would on original Atari machine. Still, our compatibility ratio is much much higher than any of the TOS clones achieved so far.</small>
 	    </li>
 	  </ul>
 	</p>
-	<p>ARAnyM has been intended to run primarily on Linux/x86 but thanks to libSDL and effort of some ARAnyM team members it currently runs on the following platforms and operating systems:
+	<p>Thanks to libSDL2 ARAnyM runs on many platforms. Ready-to-run binaries are built for:
       <ul>
-        <li><a href="http://www.debian.org/releases/woody/releasenotes">All 11 Debian GNU/Linux platforms</a></li>
-        <li>MS Windows/x86 (Cygwin)</li>
-        <li>NetBSD/x86</li>
-        <li>OpenBSD/x86</li>
-        <li>MacOS X/PPC</li>
-        <li>Irix/SGI</li>
-        <li>Solaris/Sun Sparc</li>
-        <li>FreeMiNT/m68k (in progress)</li>
-        <li>FreeBSD/x86 (in progress)</li>
+        <li>Linux on x86-64 and AArch64 (tarball and AppImage)</li>
+        <li>MS Windows, 64-bit (installer and portable zip)</li>
+        <li>macOS on Intel and Apple Silicon</li>
       </ul>
-Please note that ARAnyM is tested and fully working on the Linux-ia32 only. Some of the other platforms/systems might not have all features enabled or might suffer from some bugs that are caused by limitations of the particular host operating system.
+ARAnyM can also be compiled from source on other Linux platforms (it's packaged in Debian for many architectures), FreeBSD, NetBSD, OpenBSD, Haiku and more.
 	</p>
 </div>
 
