@@ -70,3 +70,7 @@ a:hover {background-color:#eee;}
 	/*border:1px dashed #999;*/
 	line-height:1.5em;
 }
+
+/* News: keep each text close to its title, separate the entries */
+#Content.news h2 {margin-bottom:0px;}
+#Content.news p {padding:6px 10px 26px 10px;}
