@@ -38,6 +38,10 @@ News<br />
 
 <div id="Content" class="news">
 	<h1>News</h1>
+	<h2>2026-12-26: ARAnyM 2.3.0 released</h2>
+	<p><a href="https://github.com/aranym/aranym/releases/tag/ARANYM_2_3_0">Networking that just works</a>: the new user-mode (SLIRP) networking, contributed by Rob Mahlert, is now the default on Linux, macOS and Windows. The Atari gets its address by DHCP, a DNS server and access to the internet through the host, without any TAP device, root rights or setup on the host. Host ports can be forwarded to the Atari too, e.g. <code>Forward = tcp::2323-:23</code> for telnet. The setuid helper aratapif is gone: the TAP network types now use a TAP device you set up once. Plus a fix for a crash when copying big files to a disk image, and USB host fixes by David Gálvez.</p>
+	<h2>2026-12-25: ARAnyM 2.2.1 released</h2>
+	<p><a href="https://github.com/aranym/aranym/releases/tag/ARANYM_2_2_1">A bug fix release</a> that repairs the NatFeat networking, broken since 2.0.0: the network stopped working after a while, within seconds under load.</p>
 	<h2>2026-12-25: ARAnyM 2.2.0 released</h2>
 	<p>A <a href="https://github.com/aranym/aranym/releases/tag/ARANYM_2_2_0">Christmas release</a>: ARAnyM now runs an Atari program given on the command line. <code>aranym LEONID.ZIP</code> unpacks the ZIP archive and starts the program as soon as EmuTOS or TOS has booted; a program file or a floppy image works too. TOS also boots much faster. Plus fixes in the AArch64 and x86-64 JIT compilers, for the mouse after grabbing it, and for the EmuTOS logo in the desktop info dialog.</p>
 	<h2>2026-12-12: ARAnyM 2.1.0 released</h2>
